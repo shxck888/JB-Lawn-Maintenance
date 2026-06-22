@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JB Lawn Maintenance | Locally Owned Lawn Care</title>
+<meta name="description" content="JB Lawn Maintenance — locally owned lawn care offering mowing, blowing, weedeating, and edging. 100% customer recommended. Call 843-964-0793.">
+<style>
+  :root{
+    --dark-green:#1f4d2b;
+    --grass-green:#4caf50;
+    --grass-light:#6fc97a;
+    --text:#333333;
+    --muted:#5f6b62;
+    --bg:#ffffff;
+    --soft:#f4f8f4;
+    --shadow:0 8px 30px rgba(31,77,43,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+  img{display:block;max-width:100%;}
+  .container{width:100%;max-width:1140px;margin:0 auto;padding:0 24px;}
+  .section{padding:84px 0;}
+  .eyebrow{
+    color:var(--grass-green);font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;font-size:.82rem;margin-bottom:12px;
+  }
+  h2.title{font-size:2.1rem;color:var(--dark-green);line-height:1.2;margin-bottom:18px;}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:620px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);
+    backdrop-filter:blur(8px);border-bottom:1px solid #eef2ee;
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px;}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--dark-green);font-size:1.15rem;}
+  .brand .logo{
+    width:42px;height:42px;border-radius:10px;flex:none;
+    background:var(--dark-green) url('img/655117629_122101528641026843_6199149782425371131_n.jpg') center/cover;
+  }
+  .nav-links{display:flex;gap:30px;align-items:center;}
+  .nav-links a{color:var(--text);font-weight:500;transition:color .2s;}
+  .nav-links a:hover{color:var(--grass-green);}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--grass-green);color:#fff;font-weight:700;
+    padding:12px 22px;border-radius:50px;transition:transform .15s,background .2s;
+    box-shadow:0 6px 18px rgba(76,175,80,.35);
+  }
+  .btn:hover{background:var(--dark-green);transform:translateY(-2px);}
+  .btn-outline{
+    background:transparent;color:var(--dark-green);
+    border:2px solid var(--dark-green);box-shadow:none;
+  }
+  .btn-outline:hover{background:var(--dark-green);color:#fff;}
+  .nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px;}
+  .nav-toggle span{display:block;width:24px;height:2px;background:var(--dark-green);margin:5px 0;transition:.3s;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;color:#fff;overflow:hidden;}
+  .hero-bg{
+    position:absolute;inset:0;
+    background:linear-gradient(rgba(31,77,43,.62),rgba(31,77,43,.78)),
+      url('img/705237552_122112381033026843_327793739221102424_n.jpg') center/cover;
+  }
+  .hero-inner{position:relative;padding:120px 0 130px;max-width:680px;}
+  .hero .badge{
+    display:inline-block;background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.35);padding:7px 16px;border-radius:50px;
+    font-size:.82rem;font-weight:600;letter-spacing:.05em;margin-bottom:22px;
+  }
+  .hero h1{font-size:3rem;line-height:1.12;margin-bottom:20px;}
+  .hero p{font-size:1.18rem;opacity:.95;margin-bottom:34px;max-width:540px;}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap;}
+  .hero .btn-light{background:#fff;color:var(--dark-green);}
+  .hero .btn-light:hover{background:var(--grass-light);color:#fff;}
+  .hero .btn-ghost{background:rgba(255,255,255,.12);border:2px solid #fff;color:#fff;box-shadow:none;}
+  .hero .btn-ghost:hover{background:#fff;color:var(--dark-green);}
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--dark-green);color:#fff;}
+  .trust .container{display:flex;flex-wrap:wrap;justify-content:space-around;gap:24px;padding-top:34px;padding-bottom:34px;text-align:center;}
+  .trust .item .num{font-size:1.9rem;font-weight:800;color:var(--grass-light);}
+  .trust .item .lbl{font-size:.9rem;opacity:.9;}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--soft);}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 54px;}
+  .section-head .lead{margin:0 auto;}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .card{
+    background:#fff;border-radius:16px;padding:34px 26px;text-align:center;
+    box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+    border:1px solid #eef2ee;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(31,77,43,.18);}
+  .icon{
+    width:64px;height:64px;border-radius:50%;margin:0 auto 20px;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,var(--grass-green),var(--dark-green));
+  }
+  .icon svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .card h3{color:var(--dark-green);font-size:1.2rem;margin-bottom:8px;}
+  .card p{color:var(--muted);font-size:.95rem;}
+
+  /* ---------- Gallery ---------- */
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;}
+  .gallery-grid .ph{
+    height:240px;border-radius:14px;background-size:cover;background-position:center;
+    box-shadow:var(--shadow);
+  }
+  .g1{background-image:url('img/701932467_122112096129026843_3944712312968337053_n.jpg');}
+  .g2{background-image:url('img/702531122_122112093663026843_2470720418541342070_n.jpg');}
+  .g3{background-image:url('img/702564594_122112096171026843_8195784374613827955_n.jpg');}
+
+  /* ---------- About ---------- */
+  .about .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .about-img{
+    height:440px;border-radius:18px;box-shadow:var(--shadow);
+    background:url('img/702685719_122112452769026843_2139600427614072969_n.jpg') center/cover;
+  }
+  .about ul{list-style:none;margin-top:22px;display:grid;gap:14px;}
+  .about li{display:flex;gap:12px;align-items:flex-start;color:var(--text);}
+  .about li .tick{
+    flex:none;width:24px;height:24px;border-radius:50%;background:var(--grass-green);
+    display:flex;align-items:center;justify-content:center;margin-top:3px;
+  }
+  .about li .tick svg{width:13px;height:13px;stroke:#fff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+
+  /* ---------- Contact ---------- */
+  .contact{background:linear-gradient(135deg,var(--dark-green),#163b21);color:#fff;text-align:center;}
+  .contact h2{color:#fff;font-size:2.3rem;margin-bottom:14px;}
+  .contact p{opacity:.92;font-size:1.1rem;max-width:560px;margin:0 auto 34px;}
+  .phone-btn{
+    display:inline-flex;align-items:center;gap:12px;background:var(--grass-green);
+    color:#fff;font-size:1.45rem;font-weight:800;padding:18px 40px;border-radius:60px;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .15s,background .2s;
+  }
+  .phone-btn:hover{transform:scale(1.04);background:#fff;color:var(--dark-green);}
+  .phone-btn svg{width:26px;height:26px;fill:currentColor;}
+  .contact .note{margin-top:22px;font-size:.95rem;opacity:.8;}
+
+  /* ---------- Footer ---------- */
+  footer{background:#0f2716;color:#cdd8cf;padding:40px 0;text-align:center;font-size:.92rem;}
+  footer .brand{justify-content:center;color:#fff;margin-bottom:12px;}
+  footer a:hover{color:var(--grass-light);}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .about .container{grid-template-columns:1fr;gap:32px;}
+    .about-img{height:320px;order:-1;}
+    .gallery-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:680px){
+    .section{padding:60px 0;}
+    .nav-links{
+      position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;
+      gap:0;padding:8px 0;border-bottom:1px solid #eef2ee;box-shadow:var(--shadow);
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:14px 24px;width:100%;}
+    .nav-links .btn{margin:12px 24px;justify-content:center;}
+    .nav-toggle{display:block;}
+    .hero h1{font-size:2.1rem;}
+    .hero p{font-size:1.05rem;}
+    .hero-inner{padding:84px 0 90px;}
+    h2.title,.contact h2{font-size:1.7rem;}
+    .grid{grid-template-columns:1fr;}
+    .gallery-grid{grid-template-columns:1fr;}
+    .phone-btn{font-size:1.2rem;padding:16px 30px;}
+    .hero-cta{flex-direction:column;}
+    .hero-cta .btn{justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand"><span class="logo"></span>JB Lawn Maintenance</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:8439640793" class="btn">Call Now</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <span class="badge">★ 100% Customer Recommended · Locally Owned</span>
+      <h1>A Greener, Cleaner Lawn — Done Right.</h1>
+      <p>Reliable lawn care from a hardworking, locally owned team. We mow, blow, weedeat, and edge so your yard always looks its best.</p>
+      <div class="hero-cta">
+        <a href="tel:8439640793" class="btn btn-light">📞 843-964-0793</a>
+        <a href="#services" class="btn btn-ghost">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="trust">
+  <div class="container">
+    <div class="item"><div class="num">100%</div><div class="lbl">Customer Recommended</div></div>
+    <div class="item"><div class="num">4</div><div class="lbl">Core Lawn Services</div></div>
+    <div class="item"><div class="num">Local</div><div class="lbl">Owned &amp; Operated</div></div>
+    <div class="item"><div class="num">Young</div><div class="lbl">Energetic Entrepreneurs</div></div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What We Do</div>
+      <h2 class="title">Complete Lawn Care Services</h2>
+      <p class="lead">Everything your yard needs to look sharp, all from one trusted local team.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 18h18M5 18v-4a3 3 0 0 1 3-3h6M14 11V7h5l-2-3"/><circle cx="6.5" cy="18" r="1.5"/><circle cx="17.5" cy="18" r="1.5"/></svg></div>
+        <h3>Mowing</h3>
+        <p>Clean, even cuts that keep your lawn healthy and looking its best every week.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 12h7M4 8h10M4 16h8"/><path d="M14 12c3 0 6-2 6-5M16 16c2 0 4-1 4-3"/></svg></div>
+        <h3>Blowing</h3>
+        <p>We clear grass clippings, leaves, and debris from drives, walks, and patios.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v9M9 6l3-3 3 3"/><path d="M7 12c0 4 2 8 5 9 3-1 5-5 5-9"/></svg></div>
+        <h3>Weedeating</h3>
+        <p>Trimming around fences, trees, and beds for a tidy, professional finish.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20L20 4"/><path d="M4 14v6h6"/><path d="M14 4h6v6"/></svg></div>
+        <h3>Edging</h3>
+        <p>Crisp, defined borders along sidewalks and driveways for that clean-cut look.</p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="ph g1"></div>
+      <div class="ph g2"></div>
+      <div class="ph g3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-img"></div>
+    <div class="about-text">
+      <div class="eyebrow">About Us</div>
+      <h2 class="title">Young Entrepreneurs, Serious About Your Lawn</h2>
+      <p class="lead">JB Lawn Maintenance is run by two motivated 17 and 18-year-old entrepreneurs who take real pride in their work. We're local, dependable, and treat every yard like it's our own.</p>
+      <ul>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>Locally owned and operated</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>100% customer recommended</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>Hardworking, reliable, and on time</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>Friendly, neighborly service you can trust</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="eyebrow" style="color:var(--grass-light)">Get In Touch</div>
+    <h2>Ready for a Better-Looking Lawn?</h2>
+    <p>Call today for a free quote. We'll keep your yard looking sharp all season long.</p>
+    <a href="tel:8439640793" class="phone-btn">
+      <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.05-.24 11.36 11.36 0 0 0 3.56.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.56 1 1 0 0 1-.24 1.05z"/></svg>
+      843-964-0793
+    </a>
+    <p class="note">Tap the number above to call us directly.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="brand"><span class="logo" style="width:34px;height:34px;background:url('img/655117629_122101528641026843_6199149782425371131_n.jpg') center/cover"></span>JB Lawn Maintenance</div>
+    <p>Locally owned lawn care · <a href="tel:8439640793">843-964-0793</a></p>
+    <p style="margin-top:8px;opacity:.7">&copy; 2026 JB Lawn Maintenance. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const toggle=document.getElementById('navToggle');
+  const links=document.getElementById('navLinks');
+  toggle.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body>
+</html>
